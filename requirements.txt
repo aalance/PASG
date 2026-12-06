@@ -1,0 +1,10 @@
+torch>=2.0
+compressai>=1.2
+timm>=0.6
+einops>=0.6
+numpy
+Pillow
+# demo figure
+matplotlib
+# tools/compute_saliency_mdsam.py only
+# opencv-python

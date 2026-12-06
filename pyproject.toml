@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pasg"
+version = "1.0.0"
+description = "ROI-first, packet-progressive transmission for frozen learned image codecs"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0",
+    "compressai>=1.2",
+    "timm>=0.6",
+    "einops>=0.6",
+    "numpy",
+    "Pillow",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+saliency = ["opencv-python"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["pasg", "pasg.models"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
